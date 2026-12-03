@@ -1,0 +1,16 @@
+# Bao cao noi bo & tai lieu rieng tu (khong day len Git)
+*.pdf
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment & secrets
+.env
+.env.*
